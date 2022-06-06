@@ -4,7 +4,7 @@ You can find in this repository the code and documentations of the Digital Ident
 
 ***
 1. [Project overview](#Project-overview)
-2. [User Documentation](https://adorsys.com/de/)
+2. [User Documentation](https://github.com/amosproj/amos2022ss04-digital-identity/wiki/User-Documentation)
 3. [Design Documentation](https://adorsys.com/de/)
 4. [Build and Deploy Documentation](https://adorsys.com/de/)
 
