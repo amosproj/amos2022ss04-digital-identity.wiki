@@ -3,10 +3,10 @@ This page contains the build and deploy guide of the Digital Identity Software.
 [Docker](https://docs.docker.com/get-docker/) will be require to build and deploy our application.
 # Development Environment
 ## Prerequisites
-For setting the development server up Node.js, Marven, Docker and Angular CLI is required:
+For setting the development server up following modules are required:
 1. Node.js
 2. Angular CLI
-3. Marven
+3. Maven
 4. Docker 
 
 
