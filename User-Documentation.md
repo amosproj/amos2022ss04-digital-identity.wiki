@@ -5,7 +5,7 @@ This document helps the user to use the Digital Identity Software and to underst
 the following views can be found on the application.
 
 * [Login Page](#Login-Page)
-* [Home(Dashboard)](#Home(Dashboard))
+* [Home (Dashboard)](#Home(Dashboard))
 * [Overview of Digital Identities](#Overview-of-Digital-Identities)
 * [Create new Digital Identity](#Create-new-Digital-Identity)
 * [Overview of Schemas](#Overview-of-Schemas)
