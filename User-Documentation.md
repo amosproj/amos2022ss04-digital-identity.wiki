@@ -18,7 +18,7 @@ The login page is used to log into the software by entring the email and the pas
 ![Screenshot 2022-06-06 200447](https://user-images.githubusercontent.com/88513912/172220182-3cf42234-37b7-4965-9b52-a497e47c9a38.png)
 ***
 
-##  Home(Dashboard)
+##  Home (Dashboard)
 After you are logged into the software, you are redirected to a _dashboard_ that is also the **Home** view of the application where you can see the status of the current and active digital identities. On this view you can also see a navigation menu that allows you to access other views.
 
 ![Screenshot 2022-06-06 200418](https://user-images.githubusercontent.com/88513912/172220237-c43d4ee8-aedd-4c95-a4f0-0884eaab53a5.png)
