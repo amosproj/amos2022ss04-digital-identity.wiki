@@ -25,4 +25,4 @@ In the [User Documentation](https://github.com/amosproj/amos2022ss04-digital-ide
 The [Design Documentation](https://github.com/amosproj/amos2022ss04-digital-identity/wiki/Design-Documentation) helps you to get an understanding of the systems underlying architecture.
 
 # Build and Deploy Documentation
-The [Build and Deploy Documentation]() shows you how to build and deploy the frontend and the backend.
+The [Build and Deploy Documentation](https://github.com/amosproj/amos2022ss04-digital-identity/wiki/Build-and-Deploy-Documentation) shows you how to build and deploy the frontend and the backend.
