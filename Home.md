@@ -3,7 +3,7 @@ Welcome to the **Digital Identity** wiki!
 You can find in this repository the code and documentations of the Digital Identity project. This project consists in developing an application that allows the creation of a digital identity for all the employees of the company adorsys in order to allow the access to the company thanks to this digital identity. [adorsys GmbH & CO KG](https://adorsys.com/de/) is the company we are working with on this project.
 
 ***
-1. [Project overview](Project-overview)
+1. [Project overview](#Project-overview)
 2. [User Documentation](https://adorsys.com/de/)
 3. [Design Documentation](https://adorsys.com/de/)
 4. [Build and Deploy Documentation](https://adorsys.com/de/)
