@@ -4,7 +4,7 @@ You can find in this repository the code and documentations of the Digital Ident
 
 ***
 1. [Project overview](#Project-overview)
-2. [User Documentation](https://github.com/amosproj/amos2022ss04-digital-identity/wiki/User-Documentation)
+2. [User Documentation](#User Documentation)
 3. [Design Documentation](https://adorsys.com/de/)
 4. [Build and Deploy Documentation](https://adorsys.com/de/)
 
@@ -19,7 +19,7 @@ Our project mission is to provide a web application which allows structured data
 The core feature of the software is a calculation of benchmarks regarding complexity combined with annotated result charts. To meet the objectives mentioned above, we will maintain a helpful and friendly team atmosphere.
 
 # User Documentation
-In the [User Documentation]() you will find information about how to use the application.
+In the [User Documentation](https://github.com/amosproj/amos2022ss04-digital-identity/wiki/User-Documentation) you will find information about how to use the application.
 
 # Design Documentation
 The [Design Documentation]() helps you to get an understanding of the systems underlying architecture.
