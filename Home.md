@@ -4,9 +4,9 @@ You can find in this repository the code and documentations of the Digital Ident
 
 ***
 1. [Project overview](#Project-overview)
-2. [User Documentation](#User Documentation)
-3. [Design Documentation](https://adorsys.com/de/)
-4. [Build and Deploy Documentation](https://adorsys.com/de/)
+2. [User Documentation](#User-Documentation)
+3. [Design Documentation](#Design-Documentation)
+4. [Build and Deploy Documentation](#Build-and-Deploy-Documentation)
 
 # Project overview
 The project implements a software which helps to create a digital identity for all the employees of the company adorsys.
@@ -22,7 +22,7 @@ The core feature of the software is a calculation of benchmarks regarding comple
 In the [User Documentation](https://github.com/amosproj/amos2022ss04-digital-identity/wiki/User-Documentation) you will find information about how to use the application.
 
 # Design Documentation
-The [Design Documentation]() helps you to get an understanding of the systems underlying architecture.
+The [Design Documentation](https://github.com/amosproj/amos2022ss04-digital-identity/wiki/Design-Documentation) helps you to get an understanding of the systems underlying architecture.
 
 # Build and Deploy Documentation
 The [Build and Deploy Documentation]() shows you how to build and deploy the frontend and the backend.
