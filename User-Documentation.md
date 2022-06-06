@@ -25,13 +25,13 @@ After you are logged into the software, you are redirected to a _dashboard_ that
 ***
 
 ## Overview of Digital Identities
-On this view you can have an overview of all the created digital identities and open processes. It is also possible here to perform some actions on the existing disgital identities like edit or delete them.
+On this view you can have an overview of all the created digital identities and open processes. It is also possible here to perform some actions on the existing digital identities like edit or delete them.
 
 ![Screenshot 2022-06-06 200517](https://user-images.githubusercontent.com/88513912/172220262-aaa06c6b-0ca3-4365-b5fb-48cbdecad481.png)
 ***
 
 ## Create new Digital Identity
-To create a new digital identity you just have to fill in the different fields on the Create New Identity view with the valid information. The required informations are name, surname and email of the employee whose digital information is to be created. this informations are then stored in the database and will be used later for identity verification.
+To create a new digital identity you just have to fill in the different fields on the Create New Identity view with the valid information. The required informations are name, surname and email of the employee whose digital information is to be created. This information gets stored in the database and will be used later for identity verification.
 
 
 ![Screenshot 2022-06-06 200537](https://user-images.githubusercontent.com/88513912/172220312-fde25f6f-7f3e-4491-9f47-450c6d100068.png)
