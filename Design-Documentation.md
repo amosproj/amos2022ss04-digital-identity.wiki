@@ -19,6 +19,20 @@ They are :
 ***
 
 # Code Description
-
+## Summary
+The current product consists of 3 modules and 11 components
 ![FireShot Webpage Screenshot #056 - 'digital-identity documentation' - http](https://user-images.githubusercontent.com/88513912/172239151-5dc23c1a-c8e1-4639-af20-ee8835666177.png)
+
+## Modules
+
+* AppModule: used to import other modules
+
+* AppRoutingModule: allows routing to be set up
+
+* MaterialModule: allow the use of material library
+
+![Screenshot 2022-06-06 221651](https://user-images.githubusercontent.com/88513912/172241382-580c2284-6ca2-49d9-8590-18ca0699d9dd.png)
+
+## Routes
+![Screenshot 2022-06-06 222909](https://user-images.githubusercontent.com/88513912/172243388-b138ffb9-6882-4ebd-8b26-9ed945f2a95f.png)
 
