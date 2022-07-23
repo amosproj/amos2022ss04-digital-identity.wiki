@@ -1,10 +1,25 @@
 This page contains the build and deploy guide of the Digital Identity Software.
 # Build & Deployment Process
+## Prerequisites
 [Docker](https://docs.docker.com/get-docker/) will be require to build and deploy our application.
 On ubuntu you can install the required tools with:
 ```bash
 sudo apt install docker-compose docker git nano
 ```
+
+Download the latest version and change to the corresponding folder:
+```bash
+git clone https://github.com/amosproj/amos2022ss04-digital-identity.git && cd amos2022ss04-digital-identity/
+```
+Alternatively you can download the latest release from: <https://github.com/amosproj/amos2022ss04-digital-identity/releases/latest/>
+
+## Configuration
+For entering the data regarding our mail relay and the Lissi Agent, edit the docker-compose.yml:
+```bash
+nano docker-compose.yml
+```
+The following lines arr needed to be adjusted:
+
 # Development Environment
 ## Docker
 Follow the the instructions above. Instead of the `docker-compose.yml` file you have to edit the `docker-compose.dev.yml` file accordingly.
