@@ -74,7 +74,7 @@ the _addition of schema_ is possible thanks to the **create schema** view. To cr
 ##  Overview of Credential Definition
 This view shows all the Credential Definition that have already been created and are stored.
 ![Capture d’écran 2022-07-24 190618](https://user-images.githubusercontent.com/88513912/180660504-01b615ce-7a2e-44e0-a51b-664fed4c0ea1.png)
-* On this view the user can send a credential to a digital identity by clicking on the "**send to DI**" button and choosing the digital identity to which he would like to send a credential.
+* On this view the user can send a credential to a digital identity by clicking on the "**Send to DI**" button and choosing the digital identity to which he would like to send a credential and by filling in the attributes requested.
 * The user can also thanks to this view by clicking on this icon ![Capture d’écran 2022-07-24 192905](https://user-images.githubusercontent.com/88513912/180662648-6aa86056-d5c5-41cd-b086-f30d5b82bc55.png) have a detailed overview of all the digital identities to which the credential has been sent and also the activities that have been carried out.
 * Filtering is also possible on this list of credential definition.
 ***
@@ -87,13 +87,16 @@ To create a credential definition the user can use the create credential definit
 ***
 
 ##  Overview of Proof Template
-This view shows all the schemas that have already been created and are stored in the database
+This view presents all the proof templates that have already been created and stored.
 
 ![Capture d’écran 2022-07-24 190812](https://user-images.githubusercontent.com/88513912/180660524-40f30d0f-ffd5-47ed-bda5-d9fdf794401c.png)
+* On this view the user can send a proof to a digital identity by clicking on the "**Send to DI**" button and choosing the digital identity to which he would like to send a proof.
+* The user can also thanks to this view by clicking on this icon ![Capture d’écran 2022-07-24 192905](https://user-images.githubusercontent.com/88513912/180662648-6aa86056-d5c5-41cd-b086-f30d5b82bc55.png) have a detailed overview of all the digital identities to which the proof has been sent and also the activities that have been carried out.
+* Filtering is also possible on this list of proof template.
 ***
 
 ## Create new Proof Template
-the _addition of schema_ is possible thanks to the **create schema** view. To create a schema we need valid information such as the icon associated with this schema, the name and the version but there is also the possibility to add attributes while choosing their type among the existing types such as _String_, _number_, _date_ and _email_
+
 
 ![Capture d’écran 2022-07-24 190738](https://user-images.githubusercontent.com/88513912/180660528-4bd77ca2-0df0-4bf0-a315-69ddc5f91cd7.png)
 ***
