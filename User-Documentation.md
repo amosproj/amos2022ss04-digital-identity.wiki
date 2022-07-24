@@ -28,7 +28,7 @@ The login page is used to log into the software by entring the email and the pas
 ***
 
 ##  Home (Landing Page)
-After you are logged into the software, you are redirected to a _landing page_ that is also the **Home** view of the application where you can see cards that allow quick access to other pages of the application. On this view you can also see a navigation menu that allows you to access other views.
+After you are logged into the software, you are redirected to a _landing page_ that is also the **Home** view of the application where you can see cards that allow quick access to overview pages of the application. On this view you can also see a navigation menu that allows you to access other views.
 
 ![Capture d’écran 2022-07-24 190214](https://user-images.githubusercontent.com/88513912/180660304-f8b03054-0e45-4b16-b966-30ea4251deb8.png)
 
@@ -42,15 +42,17 @@ implements the change password functionality.
 On this view you can have an overview of all the created digital identities and open processes. It is also possible here to perform some actions on the existing digital identities like edit or delete them.
 
 ![Capture d’écran 2022-07-24 190311](https://user-images.githubusercontent.com/88513912/180660328-865271d4-698c-421c-b6e4-e900f7cc54a0.png)
-
+* ![Capture d’écran 2022-07-24 192844](https://user-images.githubusercontent.com/88513912/180661045-9214e703-bddc-45cc-80be-5e0e3fdb29eb.png) implements the edit functionality. By clicking on this icon a pop-up opens and allows us to modify the information concerning the Digital Identity/Connection.
+* ![Capture d’écran 2022-07-24 192905](https://user-images.githubusercontent.com/88513912/180661172-0c338cf4-c80c-4663-b535-880c24be16d0.png) by clicking on this icon the user gets more detail on the credential and the proof associated with the Digital Identity/Connection.
+* ![Capture d’écran 2022-07-24 192918](https://user-images.githubusercontent.com/88513912/180661248-12aaed19-34fd-4c27-9975-5478a7427fe6.png) uses to delete the Digital Identity/Connection.
 
 ***
 
 ## Create new Digital Identity
-To create a new digital identity you just have to fill in the different fields on the Create New Identity view with the valid information. The required informations are name, surname and email of the employee whose digital information is to be created. This information gets stored in the database and will be used later for identity verification.
+To create a new digital identity the user just have to fill in the different fields on the Create New Identity view with the valid information. The required informations are name, surname and email of the employee whose digital information is to be created. This information gets stored and will be used later for identity verification.
 
 ![Capture d’écran 2022-07-24 190410](https://user-images.githubusercontent.com/88513912/180660352-40fcb2fb-d3f1-4876-9c70-4cb59c9725ea.png)
-
+* During the creation of a Digital Identity/Connection the user can specify if the Digital Identity/Connection created is that of an HR employee by clicking in the checkbox next to HR employee on the view and in this case the employee who has this di will receive by email in addition to a qrcode, a password which will allow him to have access to the various functionalities of the application and to use the application as an HR employee.
 ***
 
 ##  Overview of Schemas
