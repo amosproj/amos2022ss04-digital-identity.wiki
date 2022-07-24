@@ -97,6 +97,12 @@ This view presents all the proof templates that have already been created and st
 
 ## Create new Proof Template
 
+This page allows the user to create a new proof template. To create a new proof template the user must follow 4 steps.
 
 ![Capture d’écran 2022-07-24 190738](https://user-images.githubusercontent.com/88513912/180660528-4bd77ca2-0df0-4bf0-a315-69ddc5f91cd7.png)
+
+* The first step is to enter the name and the version of the proof template that we would like to create.
+* The second is to choose a credential definition from the already existing list.
+* The third allows the user to specify the action to be automated.
+* And the last step allows to add Self Attested Attributes and finish with the creation of the proof template.
 ***
