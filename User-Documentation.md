@@ -45,6 +45,7 @@ On this view you can have an overview of all the created digital identities and 
 * ![Capture d’écran 2022-07-24 192844](https://user-images.githubusercontent.com/88513912/180661045-9214e703-bddc-45cc-80be-5e0e3fdb29eb.png) implements the edit functionality. By clicking on this icon a pop-up opens and allows us to modify the information concerning the Digital Identity/Connection.
 * ![Capture d’écran 2022-07-24 192905](https://user-images.githubusercontent.com/88513912/180661172-0c338cf4-c80c-4663-b535-880c24be16d0.png) by clicking on this icon the user gets more detail on the credential and the proof associated with the Digital Identity/Connection.
 * ![Capture d’écran 2022-07-24 192918](https://user-images.githubusercontent.com/88513912/180661248-12aaed19-34fd-4c27-9975-5478a7427fe6.png) uses to delete the Digital Identity/Connection.
+* The user can make use of the filter to filter the list of Digital identity. He can choose the column of the table on which he would like to filter and use the search bar to add the filters.
 
 ***
 
@@ -56,29 +57,33 @@ To create a new digital identity the user just have to fill in the different fie
 ***
 
 ##  Overview of Schemas
-This view shows all the schemas that have already been created and are stored in the database
+This view shows all the schemas with their version and status that have already been created.
 
 ![Capture d’écran 2022-07-24 190515](https://user-images.githubusercontent.com/88513912/180660378-aaeda358-ec8f-45b5-80e5-aa5bf39014e9.png)
+* To get more detail about a schema the user can click on ![Capture d’écran 2022-07-24 200138](https://user-images.githubusercontent.com/88513912/180662075-12faa8dd-9247-4eab-833b-ba87dc0ad9a7.png).
+* It is also possible to filter the list of schema.
 
 ***
 
 ## Create new Schema
-the _addition of schema_ is possible thanks to the **create schema** view. To create a schema we need valid information such as the icon associated with this schema, the name and the version but there is also the possibility to add attributes while choosing their type among the existing types such as _String_, _number_, _date_ and _email_
+the _addition of schema_ is possible thanks to the **create schema** view. To create a schema the user must fill in the following information: the name of the schema, the version and the image associated with this schema (_unfortunately this is not yet supported_), but there is also the possibility to add attributes while choosing their type among the existing types such as _String_, _number_, _date_ and _email_.
 
 ![Capture d’écran 2022-07-24 190437](https://user-images.githubusercontent.com/88513912/180660393-e5217d09-4c87-4925-ac02-766164e6ef09.png)
 ***
 
 ##  Overview of Credential Definition
-This view shows all the schemas that have already been created and are stored in the database
+This view shows all the Credential Definition that have already been created and are stored.
 ![Capture d’écran 2022-07-24 190618](https://user-images.githubusercontent.com/88513912/180660504-01b615ce-7a2e-44e0-a51b-664fed4c0ea1.png)
-
+* On this view the user can send a credential to a digital identity by clicking on the "**send to DI**" button and choosing the digital identity to which he would like to send a credential.
+* The user can also thanks to this view by clicking on this icon ![Capture d’écran 2022-07-24 192905](https://user-images.githubusercontent.com/88513912/180662648-6aa86056-d5c5-41cd-b086-f30d5b82bc55.png) have a detailed overview of all the digital identities to which the credential has been sent and also the activities that have been carried out.
+* Filtering is also possible on this list of credential definition.
 ***
 
 ## Create new Credential Definition
-the _addition of schema_ is possible thanks to the **create schema** view. To create a schema we need valid information such as the icon associated with this schema, the name and the version but there is also the possibility to add attributes while choosing their type among the existing types such as _String_, _number_, _date_ and _email_
+To create a credential definition the user can use the create credential definition button on the credential definition overview page or simply use the navigation bar.
 
 ![Capture d’écran 2022-07-24 190542](https://user-images.githubusercontent.com/88513912/180660517-b08729b3-c783-4666-bfc3-77d4e211e518.png)
-
+* The user must enter a name for the credential definition to be created, optionally enter a comment, specify whether the credential definition is revocable using the checkbox and finally associate a schema with the new credential definition.
 ***
 
 ##  Overview of Proof Template
