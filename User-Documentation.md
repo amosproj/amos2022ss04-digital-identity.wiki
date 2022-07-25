@@ -49,11 +49,24 @@ implements the change password functionality. After clicking on it the user is r
 ## Overview of Digital Identities
 On this view you can have an overview of all the created digital identities and open processes. It is also possible here to perform some actions on the existing digital identities like edit or delete them.
 
-![Capture d’écran 2022-07-24 190311](https://user-images.githubusercontent.com/88513912/180660328-865271d4-698c-421c-b6e4-e900f7cc54a0.png)
-* ![Capture d’écran 2022-07-24 192844](https://user-images.githubusercontent.com/88513912/180661045-9214e703-bddc-45cc-80be-5e0e3fdb29eb.png) implements the edit functionality. By clicking on this icon a pop-up opens and allows us to modify the information concerning the Digital Identity/Connection.
-* ![Capture d’écran 2022-07-24 192905](https://user-images.githubusercontent.com/88513912/180661172-0c338cf4-c80c-4663-b535-880c24be16d0.png) by clicking on this icon the user gets more detail on the credential and the proof associated with the Digital Identity/Connection.
+![Capture d’écran 2022-07-25 190503](https://user-images.githubusercontent.com/88513912/180845397-a20c12cb-289e-4a70-98fb-722419a95f2e.png)
+
+* ![Capture d’écran 2022-07-24 192844](https://user-images.githubusercontent.com/88513912/180661045-9214e703-bddc-45cc-80be-5e0e3fdb29eb.png) implements the edit functionality. By clicking on this icon a pop-up opens and allows the user to modify the information concerning the Digital Identity/Connection.
+![Capture d’écran 2022-07-25 185818](https://user-images.githubusercontent.com/88513912/180844345-395ff974-a7e7-45f6-8490-17384f71fe6f.png)
+
+* ![Capture d’écran 2022-07-24 192905](https://user-images.githubusercontent.com/88513912/180661172-0c338cf4-c80c-4663-b535-880c24be16d0.png) by clicking on this icon, a pop-up windows opens which displays table showing credentials offered and issued, but also a table showing the proofs requested and received from connections. The credential table has columns that indicate the name of the credential, whether the credential has been issued or created and the time associated with this operation. That for the proof is the same but what is indicated is whether the proof was requested or received by the connection.
+
+![image](https://user-images.githubusercontent.com/88513912/180844942-ba691622-5b40-42f1-bac4-b469c8368ef7.png)
+
+
 * ![Capture d’écran 2022-07-24 192918](https://user-images.githubusercontent.com/88513912/180661248-12aaed19-34fd-4c27-9975-5478a7427fe6.png) uses to delete the Digital Identity/Connection.
+
+   ![Capture d’écran 2022-07-25 185921](https://user-images.githubusercontent.com/88513912/180845699-625dcde6-9d73-4438-89d5-497000fe4006.png)
+
+
 * The user can make use of the filter to filter the list of Digital identity. He can choose the column of the table on which he would like to filter and use the search bar to add the filters.
+![Capture d’écran 2022-07-25 190220](https://user-images.githubusercontent.com/88513912/180845549-46d4b8e4-74d3-4a94-aa6f-709343674d4f.png)
+
 
 ***
 
