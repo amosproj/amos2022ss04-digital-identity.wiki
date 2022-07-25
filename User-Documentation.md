@@ -82,12 +82,15 @@ This view shows all the schemas with their version and status that have already 
 
 ![Capture d’écran 2022-07-24 190515](https://user-images.githubusercontent.com/88513912/180660378-aaeda358-ec8f-45b5-80e5-aa5bf39014e9.png)
 * To get more detail about a schema the user can click on ![Capture d’écran 2022-07-24 200138](https://user-images.githubusercontent.com/88513912/180662075-12faa8dd-9247-4eab-833b-ba87dc0ad9a7.png).
+
+  ![image](https://user-images.githubusercontent.com/88513912/180851626-825555bf-abf9-437d-9551-f12f3a2c4dbc.png)
+
 * It is also possible to filter the list of schema.
 
 ***
 
 ## Create new Schema
-the _addition of schema_ is possible thanks to the **create schema** view. To create a schema the user must fill in the following information: the name of the schema, the version and the image associated with this schema (_unfortunately this is not yet supported_), but there is also the possibility to add attributes while choosing their type among the existing types such as _String_, _number_, _date_ and _email_.
+The _addition of schema_ is possible thanks to the **create schema** view. To create a schema the user must fill in the following information: the name of the schema, the version and the image associated with this schema (_unfortunately this is not yet supported_), but there is also the possibility to add attributes while choosing their type among the existing types such as _String_, _number_, _date_ and _email_.
 
 ![Capture d’écran 2022-07-24 190437](https://user-images.githubusercontent.com/88513912/180660393-e5217d09-4c87-4925-ac02-766164e6ef09.png)
 ***
@@ -96,15 +99,22 @@ the _addition of schema_ is possible thanks to the **create schema** view. To cr
 This view shows all the Credential Definition that have already been created and are stored.
 ![Capture d’écran 2022-07-24 190618](https://user-images.githubusercontent.com/88513912/180660504-01b615ce-7a2e-44e0-a51b-664fed4c0ea1.png)
 * On this view the user can send a credential to a digital identity by clicking on the "**Send to DI**" button and choosing the digital identity to which he would like to send a credential and by filling in the attributes requested.
+
+  ![image](https://user-images.githubusercontent.com/88513912/180852771-af09fca4-b425-4472-a235-1ba255ce9bad.png)
+
 * The user can also thanks to this view by clicking on this icon ![Capture d’écran 2022-07-24 192905](https://user-images.githubusercontent.com/88513912/180662648-6aa86056-d5c5-41cd-b086-f30d5b82bc55.png) have a detailed overview of all the digital identities to which the credential has been sent and also the activities that have been carried out.
+  
+  ![image](https://user-images.githubusercontent.com/88513912/180852544-18fa5df3-d6c6-4fdb-8d93-52bfddf1eb5f.png)
+
+
 * Filtering is also possible on this list of credential definition.
 ***
 
 ## Create new Credential Definition
 To create a credential definition the user can use the create credential definition button on the credential definition overview page or simply use the navigation bar.
 
-![Capture d’écran 2022-07-24 190542](https://user-images.githubusercontent.com/88513912/180660517-b08729b3-c783-4666-bfc3-77d4e211e518.png)
-* The user must enter a name for the credential definition to be created, optionally enter a comment, specify whether the credential definition is revocable using the checkbox and finally associate a schema with the new credential definition.
+![Capture d’écran 2022-07-25 184920](https://user-images.githubusercontent.com/88513912/180853082-bc44f720-e388-46b0-b982-0214c1bc0964.png)
+The user must enter a name for the credential definition to be created, optionally enter a comment, specify whether the credential definition is revocable using the checkbox (_unfortunately it is not supported by lissi yet_) and finally associate a schema with the new credential definition.
 ***
 
 ##  Overview of Proof Template
@@ -112,7 +122,15 @@ This view presents all the proof templates that have already been created and st
 
 ![Capture d’écran 2022-07-24 190812](https://user-images.githubusercontent.com/88513912/180660524-40f30d0f-ffd5-47ed-bda5-d9fdf794401c.png)
 * On this view the user can send a proof to a digital identity by clicking on the "**Send to DI**" button and choosing the digital identity to which he would like to send a proof.
+
+  ![image](https://user-images.githubusercontent.com/88513912/180853661-fac19e78-36ee-4991-85e6-4d9df9743d74.png)
+
+
 * The user can also thanks to this view by clicking on this icon ![Capture d’écran 2022-07-24 192905](https://user-images.githubusercontent.com/88513912/180662648-6aa86056-d5c5-41cd-b086-f30d5b82bc55.png) have a detailed overview of all the digital identities to which the proof has been sent and also the activities that have been carried out.
+
+  ![image](https://user-images.githubusercontent.com/88513912/180853903-aea5349b-1267-4ec5-bdd7-aace31271264.png)
+
+
 * Filtering is also possible on this list of proof template.
 ***
 
@@ -123,7 +141,23 @@ This page allows the user to create a new proof template. To create a new proof 
 ![Capture d’écran 2022-07-24 190738](https://user-images.githubusercontent.com/88513912/180660528-4bd77ca2-0df0-4bf0-a315-69ddc5f91cd7.png)
 
 * For the first step the HE employee should enter the name and the version of the proof template that he would like to create. If the formats of the different fields are respected the button "**Next**" will be activated and by clicking on it we will be directed to the next step (Select Cred. Defs).
+
+  ![image](https://user-images.githubusercontent.com/88513912/180854393-1d244387-df80-489c-8c8d-b5d7ed3aa1b5.png)
+
+
 * Being in the second step it is possible to return to the previous step by clicking on **Back**. In step two it is possible to select the credential definitions needed for the creation of the proof template. If no credential definition is selected, the HE employee cannot go to the next step but if at least one credential definition is selected he can continue the creation process.
+
+  ![image](https://user-images.githubusercontent.com/88513912/180854616-02f25f8a-74ee-45b9-94a2-5e84e1da4912.png)
+
+
 * The third allows the user to specify the action to be automated. It is only possible here to specify to automatically issue the credential and this will only be done when the proof request has been answered in the lissi wallet application when the created proof will be in use. To use this option you must have selected in the previous step just a credential definition. unfortunately this option is not yet possible for several credential definitions. When the automatic issuance feature is activated, there is an additional step which is added and which consists in configuring the credential which will be automatically issued each time the proof is presented. This process has a parameter called the timeout which is defined by default at 1 minute but which can be modified by the HR employee and when this time has elapsed the automation process is stopped.
-* At the last step we have a general overview of all the data that have been entered for the creation of the proof, in addition to this we have the possibility of adding selft-attested attributes and click on the **Create Proof Template** button to complete the creation process.
+  ![image](https://user-images.githubusercontent.com/88513912/180854770-f428f1d0-9f68-4c52-b925-054966ce4af1.png)
+
+  
+  ![image](https://user-images.githubusercontent.com/88513912/180855290-36793b07-afa4-4c0d-80f0-8d66c49b50c2.png)
+
+* At the last step we have a general overview of all the data that have been entered for the creation of the proof, in addition to this the user has the possibility of adding selft-attested attributes and click on the **Create Proof Template** button to complete the creation process.
+
+  ![image](https://user-images.githubusercontent.com/88513912/180855434-767b4b3c-2bb1-4481-a02e-4c8472daceee.png)
+
 ***
