@@ -105,8 +105,8 @@ This page allows the user to create a new proof template. To create a new proof 
 
 ![Capture d’écran 2022-07-24 190738](https://user-images.githubusercontent.com/88513912/180660528-4bd77ca2-0df0-4bf0-a315-69ddc5f91cd7.png)
 
-* The first step is to enter the name and the version of the proof template that we would like to create.
-* The second is to choose a credential definition from the already existing list.
-* The third allows the user to specify the action to be automated.
+* For the first step the HE employee should enter the name and the version of the proof template that he would like to create. If the formats of the different fields are respected the button "**Next**" will be activated and by clicking on it we will be directed to the next step (Select Cred. Defs).
+* Being in the second step it is possible to return to the previous step by clicking on **Back**. In step two it is possible to select the credential definitions needed for the creation of the proof template. If no credential definition is selected, the HE employee cannot go to the next step but if at least one credential definition is selected he can continue the creation process.
+* The third allows the user to specify the action to be automated. It is only possible here to specify to automatically issue the credential and this will only be done when the proof request has been answered in the lissi wallet application when the created proof will be in use. To use this option you must have selected in the previous step just a credential definition. unfortunately this option is not yet possible for several credential definitions.
 * And the last step allows to add Self Attested Attributes and finish with the creation of the proof template.
 ***
