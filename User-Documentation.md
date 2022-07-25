@@ -56,7 +56,7 @@ On this view you can have an overview of all the created digital identities and 
 
 * ![Capture d’écran 2022-07-24 192905](https://user-images.githubusercontent.com/88513912/180661172-0c338cf4-c80c-4663-b535-880c24be16d0.png) by clicking on this icon, a pop-up windows opens which displays table showing credentials offered and issued, but also a table showing the proofs requested and received from connections. The credential table has columns that indicate the name of the credential, whether the credential has been issued or created and the time associated with this operation. That for the proof is the same but what is indicated is whether the proof was requested or received by the connection.
 
-![image](https://user-images.githubusercontent.com/88513912/180844942-ba691622-5b40-42f1-bac4-b469c8368ef7.png)
+  ![image](https://user-images.githubusercontent.com/88513912/180844942-ba691622-5b40-42f1-bac4-b469c8368ef7.png)
 
 
 * ![Capture d’écran 2022-07-24 192918](https://user-images.githubusercontent.com/88513912/180661248-12aaed19-34fd-4c27-9975-5478a7427fe6.png) uses to delete the Digital Identity/Connection.
