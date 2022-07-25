@@ -23,7 +23,8 @@ The login page is used to log into the software by entring the email and the pas
 * To have access to the different views and functionalities of the application, the user must be registered beforehand and have obtained an initial password which will allow him to make his first connection.
 * On the login page the user has the possibility of displaying his password in plain text by clicking on the following icon 
 ![Capture d’écran 2022-07-24 020228](https://user-images.githubusercontent.com/88513912/180627891-398ff8aa-b19d-4a81-801a-06e9b00057c3.png).
-* In case the user has forgotten his password, he can click on "**Forgot password?**" to obtain a new password by email after entering his email address with which he registered.
+* In case the user has forgotten his password, he can click on "**Forgot password?**" to obtain a new password by email after entering his email address with which he registered. After clicking on it the user gets this pop up:
+![Capture d’écran 2022-07-25 075823](https://user-images.githubusercontent.com/88513912/180717188-a2d633f4-3df9-4528-ad96-95222af785d2.png)
 * when the user clicks on login after having filled in the correct login data, he is redirected to the landing page of the application.
 ***
 
@@ -33,7 +34,10 @@ After you are logged into the software, you are redirected to a _landing page_ t
 ![Capture d’écran 2022-07-24 190214](https://user-images.githubusercontent.com/88513912/180660304-f8b03054-0e45-4b16-b966-30ea4251deb8.png)
 
 * ![Capture d’écran 2022-07-24 023220](https://user-images.githubusercontent.com/88513912/180628584-71b4473c-03d1-4ca5-a9d7-552348e6c5e9.png)
-implements the change password functionality.
+implements the change password functionality. After clicking on it the user is redirected to this view:
+
+![Capture d’écran 2022-07-25 075741](https://user-images.githubusercontent.com/88513912/180717805-efd80593-4d3c-4ad5-8fb1-6503693b48cf.png)
+
 * ![Capture d’écran 2022-07-24 023202](https://user-images.githubusercontent.com/88513912/180628644-bd5b39e0-f28a-4096-95c2-6599630eaac7.png) is used to log the user out.
 
 ***
