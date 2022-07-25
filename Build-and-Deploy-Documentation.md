@@ -18,7 +18,57 @@ For entering the data regarding our mail relay and the Lissi Agent, edit the doc
 ```bash
 nano docker-compose.yml
 ```
-The following lines arr needed to be adjusted:
+The following lines are needed to be adjusted:
+
+```bash
+    environment:
+      MYSQL_HOST: mysql
+      HOSTNAME: 
+      # Mail Relay Configuration:
+      MAIL_RELAY_HOST: smtp.gmail.com # <-
+      MAIL_RELAY_PORT: 587 # <-
+      MAIL_RELAY_USERNAME: myemail@gmail.com # <-
+      MAIL_RELAY_PASSWORD: kjahdfklfjhsdk # <-
+      MAIL_RELAY_SMTP: "true" # <-
+      MAIL_RELAY_STARRTTLS: "true" # <-
+      # Lissi API Configuration
+      LISSI_API_URL: https://myagent.domain.com # <-
+      LISSI_API_AUTH_CLIENT_ID: spring-boot-client # <-
+      LISSI_API_AUTH_CLIENT_SECRET: sadfkjhsadkjh5klj1h231l2kjhsasal # <-
+```
+
+In the end only the ports of the frontend are exposed. If you want to change them: you can do it here:
+
+```bash
+  caddy:
+    image: caddy
+    restart: unless-stopped
+    ports:
+      - "80:80" # <- Change the number before the ':'
+      - "443:443" # <- Change the number before the ':'
+    volumes:
+      - ./caddy/Caddyfile:/etc/caddy/Caddyfile
+      - ./src/digitalIdentity-frontend/dist/digital-identity:/srv
+      - caddy_data:/data
+      - caddy_config:/config
+```
+
+## Compose and Start
+To finally start everything you only need to call docker-compose in the `amos2022ss04-digital-identity` directory:
+```
+docker-compose up -d 
+```
+
+## Uninstall everything:
+```
+docker-compose down
+docker-compose down --volumes # (Also delete the database)
+cd ..
+rm -rf amos2022ss04-digital-identity
+apt purge docker-compose docker # (If you want to uninstall docker also)
+apt autoremove --purge
+```
+
 
 # Development Environment
 ## Docker
