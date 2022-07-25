@@ -28,6 +28,10 @@ The login page is used to log into the software by entring the email and the pas
 * when the user clicks on login after having filled in the correct login data, he is redirected to the landing page of the application.
 ***
 
+### Creation of first user:
+
+For that click on 'Forgot Password?' and enter the mail of the first HR employee. He gets then a mail with a start password. (That works only once on new, fresh instances)
+
 ##  Home (Landing Page)
 After you are logged into the software, you are redirected to a _landing page_ that is also the **Home** view of the application where you can see cards that allow quick access to overview pages of the application. On this view you can also see a navigation menu that allows you to access other views.
 
