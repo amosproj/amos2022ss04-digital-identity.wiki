@@ -80,6 +80,11 @@ docker-compose -f docker-compose.prod.build.yml up
 docker-compose up -d 
 ```
 
+### Creation of first user:
+For that click on 'Forgot Password?' and enter the mail of the first HR employee.
+He gets then a mail with a start password.
+(That works only once on new, fresh instances)
+
 ## Uninstall everything:
 ```
 docker-compose down
