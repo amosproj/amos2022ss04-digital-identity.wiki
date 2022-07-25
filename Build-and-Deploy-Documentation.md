@@ -1,7 +1,7 @@
 This page contains the build and deploy guide of the Digital Identity Software.
 # Build & Deployment Process
 ## Prerequisites
-[Docker](https://docs.docker.com/get-docker/) will be require to build and deploy our application.
+[Docker](https://docs.docker.com/get-docker/) will be required to build and deploy our application.
 On ubuntu you can install the required tools with:
 ```bash
 sudo apt install docker-compose docker git nano
@@ -37,7 +37,7 @@ The following lines are needed to be adjusted:
       LISSI_API_AUTH_CLIENT_SECRET: sadfkjhsadkjh5klj1h231l2kjhsasal # <-
 ```
 
-In the end only the ports of the frontend are exposed. If you want to change them: you can do it here:
+In the end only the ports of the frontend are exposed. If you want to change them you can do it here:
 
 ```bash
   caddy:
@@ -81,9 +81,9 @@ docker-compose up -d
 ```
 
 ### Creation of first user:
-For that click on 'Forgot Password?' and enter the mail of the first HR employee.
-He gets then a mail with a start password.
-(That works only once on new, fresh instances)
+To do so click on 'Forgot Password?' and enter the email address of the first HR employee.
+He gets then an email with a initial password.
+(That works only once on new, fresh instances of the application)
 
 ## Uninstall everything:
 ```
@@ -91,7 +91,7 @@ docker-compose down
 docker-compose down --volumes # (Also delete the database)
 cd ..
 rm -rf amos2022ss04-digital-identity
-apt purge docker-compose docker # (If you want to uninstall docker also)
+apt purge docker-compose docker # (If you want to also uninstall docker)
 apt autoremove --purge
 ```
 
@@ -150,7 +150,7 @@ quit;
 #### Set up mail relay:
 
 - In `src/digitalIdentity-backend/src/main/resources/application.properties` you have to define the mail settings.
-- For a gmail adress you need to create an app password, which you need to enter in the application.properties file. (<https://support.google.com/accounts/answer/185833>)
+- For a gmail address you need to create an app password, which you need to enter in the application.properties file. (<https://support.google.com/accounts/answer/185833>)
 - A valid section in application.properties could look like this:
 
 ```
