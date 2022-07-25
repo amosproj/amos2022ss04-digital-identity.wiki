@@ -53,9 +53,30 @@ In the end only the ports of the frontend are exposed. If you want to change the
       - caddy_config:/config
 ```
 
+### Enable https://
+For that you have to edit the Caddyfile:
+
+```
+nano caddy/Caddyfile
+```
+Change:
+```
+http:// { # <- replace http:// with your domain.
+    encode gzip
+    # ...
+```
+to e.g. 
+```
+www.example.com {
+    encode gzip
+    # ...
+```
+
+
 ## Compose and Start
 To finally start everything you only need to call docker-compose in the `amos2022ss04-digital-identity` directory:
 ```
+docker-compose -f docker-compose.prod.build.yml up
 docker-compose up -d 
 ```
 
