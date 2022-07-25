@@ -16,7 +16,7 @@ The following views can be found in our application.
 * [Create new Proof Template](#Create-new-Proof-Template)
 
 ## Login Page
-The login page is used to log in to the software by entering the email and password. It is the first page that appears after you launching the application.
+The login page is used to log in to the software by entering the email and password. It is the first page that appears when launching the application.
 
 ![Capture d’écran 2022-07-24 190116](https://user-images.githubusercontent.com/88513912/180660286-38281612-4ed7-470d-825b-5e3db9c4aa59.png)
 
