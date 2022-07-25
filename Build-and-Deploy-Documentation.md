@@ -53,7 +53,7 @@ In the end only the ports of the frontend are exposed. If you want to change the
       - caddy_config:/config
 ```
 
-### Enable https://
+### Enable https:// (optional)
 For that you have to edit the Caddyfile:
 
 ```
