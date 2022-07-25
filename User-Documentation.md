@@ -74,7 +74,7 @@ On this view you can have an overview of all the created digital identities and 
 To create a new digital identity the user just have to fill in the different fields on the Create New Identity view with the valid information. The required informations are name, surname and email of the employee whose digital information is to be created. This information gets stored and will be used later for identity verification.
 
 ![Capture d’écran 2022-07-24 190410](https://user-images.githubusercontent.com/88513912/180660352-40fcb2fb-d3f1-4876-9c70-4cb59c9725ea.png)
-* During the creation of a Digital Identity/Connection the user can specify if the Digital Identity/Connection created is that of an HR employee by clicking in the checkbox next to HR employee on the view and in this case the employee who has this di will receive by email in addition to a qrcode, a password which will allow him to have access to the various functionalities of the application and to use the application as an HR employee.
+During the creation of a Digital Identity/Connection the user can specify if the Digital Identity/Connection created is that of an HR employee by clicking in the checkbox next to HR employee on the view and in this case the employee who has this Digital Identity will receive by email in addition to a qrcode, a password which will allow him to use the DIdentity software as an HR employe and to be able to manage the Digital identities.
 ***
 
 ##  Overview of Schemas
