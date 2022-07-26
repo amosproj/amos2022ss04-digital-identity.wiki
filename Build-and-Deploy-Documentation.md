@@ -23,7 +23,7 @@ The following lines are needed to be adjusted:
 ```bash
     environment:
       MYSQL_HOST: mysql
-      HOSTNAME: 
+      HOSTNAME: # <-
       # Mail Relay Configuration:
       MAIL_RELAY_HOST: smtp.gmail.com # <-
       MAIL_RELAY_PORT: 587 # <-
