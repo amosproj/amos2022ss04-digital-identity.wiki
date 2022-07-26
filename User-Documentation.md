@@ -1,5 +1,5 @@
 # Introduction
-This document helps the user (HR Employee) to use the Digital Identity Software and understand the main implemented feature. Hoping that the application itself is intuitive.
+This document helps the user (HR employee) to use the Digital Identity Software and understand the main implemented feature. Hoping that the application itself is intuitive.
 
 # User Guide
 The following views can be found in our application.
