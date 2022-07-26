@@ -39,7 +39,7 @@ After you are logged in to the software, you are redirected to a _landing page_ 
 ![Capture d’écran 2022-07-24 190214](https://user-images.githubusercontent.com/88513912/180660304-f8b03054-0e45-4b16-b966-30ea4251deb8.png)
 
 * ![Capture d’écran 2022-07-24 023220](https://user-images.githubusercontent.com/88513912/180628584-71b4473c-03d1-4ca5-a9d7-552348e6c5e9.png)
-implements the change password functionality. After clicking on it the user is redirected to this view where he can set a new password which meets the password criteria (at least each one lower case, upper case and numerical character and at least characters):
+implements the change password functionality. After clicking on it the user is redirected to this view where he can set a new password which meets the password criteria (at least each one lower case, upper case and numerical character and at least 8 characters in total):
 
   ![Capture d’écran 2022-07-25 075741](https://user-images.githubusercontent.com/88513912/180717805-efd80593-4d3c-4ad5-8fb1-6503693b48cf.png)
 
