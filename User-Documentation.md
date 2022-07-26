@@ -103,7 +103,7 @@ This view shows all created credential definitions.
 
   ![image](https://user-images.githubusercontent.com/88513912/180852771-af09fca4-b425-4472-a235-1ba255ce9bad.png)
 
-* In this view the user can also have a detailed overview of all the digital identities to which the credential has been sent and also the activities concerning a credential definition by clicking on this icon ![Capture d’écran 2022-07-24 192905](https://user-images.githubusercontent.com/88513912/180662648-6aa86056-d5c5-41cd-b086-f30d5b82bc55.png).
+* By clicking on this icon ![Capture d’écran 2022-07-24 192905](https://user-images.githubusercontent.com/88513912/180662648-6aa86056-d5c5-41cd-b086-f30d5b82bc55.png) a pop-up opens and a table is displayed showing all actions of the credential definition with respect to digital identities.
   
   ![image](https://user-images.githubusercontent.com/88513912/180852544-18fa5df3-d6c6-4fdb-8d93-52bfddf1eb5f.png)
 
