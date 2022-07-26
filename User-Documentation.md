@@ -25,6 +25,7 @@ The login page is used to log in to the software by entering the email and passw
 * On the login page the user has the possibility to display his password in plain text by clicking on the following icon 
 ![Capture d’écran 2022-07-24 020228](https://user-images.githubusercontent.com/88513912/180627891-398ff8aa-b19d-4a81-801a-06e9b00057c3.png).
 * In case the user has forgotten his password, he can click on "**Forgot password?**" to obtain a new password via email after entering the email adress of his account. After clicking on it the user gets this pop up:
+
 ![Capture d’écran 2022-07-25 075823](https://user-images.githubusercontent.com/88513912/180717188-a2d633f4-3df9-4528-ad96-95222af785d2.png)
 * when the user clicks on login after having filled in the correct login data, he gets redirected to the landing page of the application.
 ***
