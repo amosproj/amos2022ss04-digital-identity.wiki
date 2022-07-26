@@ -20,7 +20,7 @@ The login page is used to log in to the software by entering the email and passw
 
 ![Capture d’écran 2022-07-24 190116](https://user-images.githubusercontent.com/88513912/180660286-38281612-4ed7-470d-825b-5e3db9c4aa59.png)
 
-* To have access to the different views and functionalities of the application, the user must be loged in and therefore registered.
+* To have access to the different views and functionalities of the application, the user must be logged in and therefore registered.
 * after the registration process the user obtains an initial password which will allow him to make his first connection.
 * On the login page the user has the possibility to display his password in plain text by clicking on the following icon 
 ![Capture d’écran 2022-07-24 020228](https://user-images.githubusercontent.com/88513912/180627891-398ff8aa-b19d-4a81-801a-06e9b00057c3.png).
