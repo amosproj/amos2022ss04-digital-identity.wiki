@@ -41,7 +41,7 @@ After you are logged in to the software, you are redirected to a _landing page_ 
 * ![Capture d’écran 2022-07-24 023220](https://user-images.githubusercontent.com/88513912/180628584-71b4473c-03d1-4ca5-a9d7-552348e6c5e9.png)
 implements the change password functionality. After clicking on it the user is redirected to this view where he can set a new password which meets the password criteria (at least each one lower case, upper case and numerical character and at least characters):
 
-![Capture d’écran 2022-07-25 075741](https://user-images.githubusercontent.com/88513912/180717805-efd80593-4d3c-4ad5-8fb1-6503693b48cf.png)
+  ![Capture d’écran 2022-07-25 075741](https://user-images.githubusercontent.com/88513912/180717805-efd80593-4d3c-4ad5-8fb1-6503693b48cf.png)
 
 * ![Capture d’écran 2022-07-24 023202](https://user-images.githubusercontent.com/88513912/180628644-bd5b39e0-f28a-4096-95c2-6599630eaac7.png) is used to log the user out.
 
@@ -155,7 +155,13 @@ This page allows the user to create a new proof template. To create a new proof 
 
   ![image](https://user-images.githubusercontent.com/88513912/180854770-f428f1d0-9f68-4c52-b925-054966ce4af1.png)
 
-Activating the checkbox and clicking 'next' leads to a page where the user can select a second credential definition. The second credential will be issued after the proof has been provided by the user. This can be used to provide credentials with attributes filled out by the owner of the digital identity. To find the credential definition quicker there is a filter function. After selecting the credential definition the attributes and data sources of all selected credential definitions show up. For each attribute the data comes from the selected credential definition in step 2. Lastly, the user can select a timeout which is initially set to 1 minute. The timeout defines the time the automated issue process of this proof template is provided. After sending this proof request, the system will periodically check whether the proof has been provided. If the time set in the timeout has elapsed, this automatic job is canceled, regardless of whether proof has been provided. 
+  Activating the checkbox and clicking 'next' leads to a page where the user can select a second credential definition. The second credential will be 
+  issued after the proof has been provided by the user. This can be used to provide credentials with attributes filled out by the owner of the digital 
+  identity. To find the credential definition quicker there is a filter function. After selecting the credential definition the attributes and data 
+  sources of all selected credential definitions show up. For each attribute the data comes from the selected credential definition in step 2. Lastly, 
+  the user can select a timeout which is initially set to 1 minute. The timeout defines the time the automated issue process of this proof template is 
+  provided. After sending this proof request, the system will periodically check whether the proof has been provided. If the time set in the timeout has 
+  elapsed, this automatic job is canceled, regardless of whether proof has been provided. 
   
   ![image](https://user-images.githubusercontent.com/88513912/180855290-36793b07-afa4-4c0d-80f0-8d66c49b50c2.png)
 
