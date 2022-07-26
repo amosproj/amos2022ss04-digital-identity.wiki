@@ -54,6 +54,7 @@ In this view, you can get an overview of all the created digital identities and 
 ![Capture d’écran 2022-07-25 190503](https://user-images.githubusercontent.com/88513912/180845397-a20c12cb-289e-4a70-98fb-722419a95f2e.png)
 
 * ![Capture d’écran 2022-07-24 192844](https://user-images.githubusercontent.com/88513912/180661045-9214e703-bddc-45cc-80be-5e0e3fdb29eb.png) implements the edit functionality. By clicking on this icon a pop-up opens and allows the user to modify the information concerning the Digital Identity/Connection.
+
 ![Capture d’écran 2022-07-25 185818](https://user-images.githubusercontent.com/88513912/180844345-395ff974-a7e7-45f6-8490-17384f71fe6f.png)
 
 * ![Capture d’écran 2022-07-24 192905](https://user-images.githubusercontent.com/88513912/180661172-0c338cf4-c80c-4663-b535-880c24be16d0.png) By clicking on this icon, a pop-up windows opens which displays a table showing credentials offered and issued, as well as a table showing the proofs requested and received from connections. The credential table has columns that indicate the name of the credential, whether the credential has been issued or created and the time associated with this operation. For proofs linked to the digital identity it is the same but it indicates whether the proof was requested or received by the connection.
@@ -67,6 +68,7 @@ In this view, you can get an overview of all the created digital identities and 
 
 
 * The user can use filters to search the list of Digital identity. He can select the column of the table he wants to filter by and use the search bar to add the filters.
+
 ![Capture d’écran 2022-07-25 190220](https://user-images.githubusercontent.com/88513912/180845549-46d4b8e4-74d3-4a94-aa6f-709343674d4f.png)
 
 
@@ -99,6 +101,7 @@ The _creation of schemas_ is possible via the **create schema** view. To create 
 
 ##  Overview of Credential Definitions
 This view shows all created credential definitions.
+
 ![Capture d’écran 2022-07-24 190618](https://user-images.githubusercontent.com/88513912/180660504-01b615ce-7a2e-44e0-a51b-664fed4c0ea1.png)
 * In this view the user can send a credential defined by one of the created credential definitions to a digital identity by clicking on the "**Send to DI**" button and choosing the digital identity to which he would like to send it and by filling in the requested attributes.
 
