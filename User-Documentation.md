@@ -18,7 +18,7 @@ The following views can be found in our application.
 ## Login Page
 The login page is used to log in to the software by entering the email and password. It is the first page that appears when launching the application.
 
-![Capture d’écran 2022-07-24 190116](https://user-images.githubusercontent.com/88513912/180660286-38281612-4ed7-470d-825b-5e3db9c4aa59.png)
+![image](https://user-images.githubusercontent.com/88513912/181117185-68883a2b-5bd2-4354-b3f4-f7ab7c156d27.png)
 
 * To have access to the different views and functionalities of the application, the user must be logged in and therefore registered.
 * after the registration process the user obtains an initial password which will allow him to make his first connection.
@@ -42,7 +42,7 @@ After you are logged in to the software, you are redirected to a _landing page_ 
 * ![Capture d’écran 2022-07-24 023220](https://user-images.githubusercontent.com/88513912/180628584-71b4473c-03d1-4ca5-a9d7-552348e6c5e9.png)
 implements the change password functionality. After clicking on it the user is redirected to this view where he can set a new password which meets the password criteria (at least each one lower case, upper case and numerical character and at least 8 characters in total):
 
-  ![Capture d’écran 2022-07-25 075741](https://user-images.githubusercontent.com/88513912/180717805-efd80593-4d3c-4ad5-8fb1-6503693b48cf.png)
+  ![image](https://user-images.githubusercontent.com/88513912/181117441-38025ab1-4c14-4bd2-a467-0925e51e705f.png)
 
 * ![Capture d’écran 2022-07-24 023202](https://user-images.githubusercontent.com/88513912/180628644-bd5b39e0-f28a-4096-95c2-6599630eaac7.png) is used to log the user out.
 
