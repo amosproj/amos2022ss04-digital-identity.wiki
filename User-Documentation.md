@@ -150,7 +150,7 @@ This page allows the user to create a new proof template. To create a new proof 
   ![image](https://user-images.githubusercontent.com/88513912/180854393-1d244387-df80-489c-8c8d-b5d7ed3aa1b5.png)
 
 
-* From the second step it is possible to return to the previous step by clicking on **Back**. In step two it is possible to select the credential definitions needed for the creation of the proof template. To continue with the next step at least one credential definition has to be selected.
+* From the second step it is possible to return to the previous step by clicking on **Back**. In step two it is possible to select the credential definitions needed for the creation of the proof template. To continue with the next step at least one credential definition has to be selected. For each attribute of the schema defined in the credential definition additionally a filter predicate can be applied, e.g. the value has to be greater than 10 (The options for predicates are >, <, >= and <= compared to a value). For accepting the proof later the predicate condition has to be fulfilled.
 
   ![image](https://user-images.githubusercontent.com/88513912/180854616-02f25f8a-74ee-45b9-94a2-5e84e1da4912.png)
 
