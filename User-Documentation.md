@@ -72,17 +72,17 @@ In this view, you can get an overview of all the created digital identities and 
 ***
 
 ## Create new Digital Identity
-To create a new digital identity the user simply needs to fill in the different input fields in the 'Create New Identity' view with the valid data. The required data is the name, surname and email of the employee whose digital information is to be created. This data gets stored and later used for identity verification in case of a HR employee.
+To create a new digital identity the user simply needs to fill in the different input fields in the 'Create New Identity' view with the valid data. The required data is the name, surname and email of the employee whose digital information is to be created. This data gets stored and is later used for identity verification in case of a HR employee.
 
 ![Capture d’écran 2022-07-24 190410](https://user-images.githubusercontent.com/88513912/180660352-40fcb2fb-d3f1-4876-9c70-4cb59c9725ea.png)
 During the creation of a digital identity/connection the user can specify if it belongs to an HR employee by clicking in the checkbox tagged with 'HR employee' and in this case the employee belonging to this digital identity will receive an additonal email to the one with connection information and the  QR code. This second email contains an initial password which allows him to use the DIdentity software as an HR employee and to manage the digital identities in the application.
 ***
 
 ##  Overview of Schemas
-This view shows all created schemas including their version and status.
+This view shows all created schemas including their version and status. The status can be 'active' or 'inactive' which indicates whether the schema is in use and therefore if credential definitions can be created from it.
 
 ![Capture d’écran 2022-07-24 190515](https://user-images.githubusercontent.com/88513912/180660378-aaeda358-ec8f-45b5-80e5-aa5bf39014e9.png)
-* To get more details about a schema the user can click on ![Capture d’écran 2022-07-24 200138](https://user-images.githubusercontent.com/88513912/180662075-12faa8dd-9247-4eab-833b-ba87dc0ad9a7.png).
+* To get more details about a schema the user can click on ![Capture d’écran 2022-07-24 200138](https://user-images.githubusercontent.com/88513912/180662075-12faa8dd-9247-4eab-833b-ba87dc0ad9a7.png). Additional information is for example an connected image and the attributes of the schema.
 
   ![image](https://user-images.githubusercontent.com/88513912/180851626-825555bf-abf9-437d-9551-f12f3a2c4dbc.png)
 
@@ -91,7 +91,7 @@ This view shows all created schemas including their version and status.
 ***
 
 ## Create new Schema
-The _creation of schemas_ is possible via the **create schema** view. To create a schema the user must fill in the following data: the name, version and image (_unfortunately the image is not yet supported_) associated with this schema. There is also the possibility to add attributes by clicking on 'add attribute and typing in a name. A schema has to contain at least one attribute to be created.
+The _creation of schemas_ is possible via the **create schema** view. To create a schema the user must fill in the following data: the name, version and image (_unfortunately the image is not yet supported_) associated with this schema. There is also the possibility to add attributes by clicking on 'add attribute' and typing in a name. A schema has to contain at least one attribute to be created.
 
 ![Capture d’écran 2022-07-24 190437](https://user-images.githubusercontent.com/88513912/180660393-e5217d09-4c87-4925-ac02-766164e6ef09.png)
 ***
@@ -157,7 +157,7 @@ This page allows the user to create a new proof template. To create a new proof 
 
   Activating the checkbox and clicking 'next' leads to a page where the user can select a second credential definition. The second credential will be 
   issued after the proof has been provided by the user. This can be used to provide credentials with attributes filled out by the owner of the digital 
-  identity. To find the credential definition quicker there is a filter function. After selecting the credential definition the attributes and data 
+  identity (self-attested attributes). To find the credential definition quicker there is a filter function. After selecting the credential definition the attributes and data 
   sources of all selected credential definitions show up. For each attribute the data comes from the selected credential definition in step 2. Lastly, 
   the user can select a timeout which is initially set to 1 minute. The timeout defines the time the automated issue process of this proof template is 
   provided. After sending this proof request, the system will periodically check whether the proof has been provided. If the time set in the timeout has 
